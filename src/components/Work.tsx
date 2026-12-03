@@ -8,6 +8,14 @@ gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
   {
+    name: "HLS Video Player",
+    category: "Android / Video Streaming",
+    tools: "Kotlin, Jetpack Compose, Media3 ExoPlayer, Go",
+    image: "/images/hls-player.jpg",
+    link: "https://github.com/harshpanchal04/hls-player",
+    alt: "HLS Video Player on Android with its playback stats overlay",
+  },
+  {
     name: "Jarvis v0",
     category: "AI Runtime",
     tools: "Python, LangGraph, bitnet.cpp, LiteLLM, MCP, Docker",
