@@ -23,14 +23,6 @@ const projects = [
     colSpan: "md:col-span-1",
   },
   {
-    title: "hls-player",
-    description: "Android HLS player that measures its own playback. Through a token-bucket proxy written for the project, ABR settled on the best-fitting rendition at 3 and 6 Mbps with 0 rebuffers in 15 runs; median first frame 1.5 to 1.8 s at those caps.",
-    tags: ["Kotlin", "Jetpack Compose", "Media3 ExoPlayer", "Go", "GitHub Actions"],
-    demoLink: "",
-    githubLink: "https://github.com/harshpanchal04/hls-player",
-    colSpan: "md:col-span-2",
-  },
-  {
     title: "Org Reasoning Engine",
     description: "Novel ML: learning without fine-tuning. Zero-weight-update Episodic Memory Learning Loop compiled into LearningEvents stored in FAISS.",
     tags: ["Python", "LangGraph", "FAISS", "BM25", "HuggingFace"],
@@ -44,7 +36,7 @@ const projects = [
     tags: ["PyTorch", "FastAPI", "WebSockets", "Diff Privacy"],
     demoLink: "https://github.com/harshpanchal04/Federated-Net-",
     githubLink: "https://github.com/harshpanchal04/Federated-Net-",
-    colSpan: "md:col-span-3",
+    colSpan: "md:col-span-2",
   },
 ];
 
